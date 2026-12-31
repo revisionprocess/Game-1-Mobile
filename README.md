@@ -16,6 +16,7 @@ This is its own build in its own repository. It was forked from **desktop v19** 
 | `tests/run-mobile-tests.mjs` | `node tests/run-mobile-tests.mjs`: iPhone-emulated tests with real touch input (needs Playwright). |
 | `icons/`, `tools/make-icons.mjs` | Home-screen icons, made from the Red character art. |
 | `docs/` | The published site. Built, so don't edit it by hand. |
+| `index.html` | Sends visitors to `docs/`, so the main link works if Pages serves the repository root. |
 
 ## Publishing
 
